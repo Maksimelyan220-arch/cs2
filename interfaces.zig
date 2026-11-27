@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-24 19:14:49.376783700 UTC
+// 2026-11-27 18:08:40.965233100 UTC
 
 pub const cs2_dumper = struct {
     pub const interfaces = struct {
