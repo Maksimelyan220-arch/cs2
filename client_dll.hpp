@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-27 18:08:40.965233100 UTC
+// 2026-12-12 14:38:49.632083100 UTC
 
 #pragma once
 
@@ -10,7 +10,7 @@ namespace cs2_dumper {
     namespace schemas {
         // Module: client.dll
         // Class count: 542
-        // Enum count: 14
+        // Enum count: 17
         namespace client_dll {
             // Alignment: 4
             // Member count: 5

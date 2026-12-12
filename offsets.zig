@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-27 18:08:40.965233100 UTC
+// 2026-12-12 14:38:49.632083100 UTC
 
 pub const cs2_dumper = struct {
     pub const offsets = struct {
@@ -22,7 +22,7 @@ pub const cs2_dumper = struct {
         };
         // Module: engine2.dll
         pub const engine2_dll = struct {
-            pub const dwBuildNumber: usize = 0x6B2D1C;
+            pub const dwBuildNumber: usize = 0x6B2D18;
             pub const dwNetworkGameClient: usize = 0x9AFB70;
             pub const dwNetworkGameClient_clientTickCount: usize = 0x398;
             pub const dwNetworkGameClient_deltaTick: usize = 0x24C;
